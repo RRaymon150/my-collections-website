@@ -350,11 +350,13 @@ button:focus-visible,
   padding: 1.15rem 1.2rem;
 }
 
-.card-icon {
+.feature-icon {
   display: block;
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 7rem;
+  height: 7rem;
   margin-bottom: 0.75rem;
+  object-fit: contain;
+  object-position: center;
 }
 
 .card h3 {
