@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+    <a class="skip-link" href="#contenuto" data-i18n="a11y.skip">Vai al contenuto</a>
 
     <header class="site-header">
       <div class="wrap header-inner">
@@ -20,109 +20,195 @@
             <span class="brand-store">My Collections: Oggetti</span>
           </span>
         </a>
-        <nav class="nav" aria-label="Principale">
-          <a href="index.html">Presentazione</a>
-          <a href="privacy.html">Privacy</a>
-          <a href="mailto:hopeandtrust.dev@gmail.com">Contatto</a>
-        </nav>
+        <div class="header-end">
+          <nav class="nav" data-i18n-aria="nav.aria" aria-label="Principale">
+            <a href="index.html" data-i18n="nav.home">Presentazione</a>
+            <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+            <a href="#contatti" data-i18n="nav.contact">Contatto</a>
+          </nav>
+          <div class="lang-switch">
+            <button type="button" class="lang-toggle" id="lang-toggle" aria-expanded="false" aria-controls="lang-list" aria-haspopup="true">
+              <span class="visually-hidden" id="lang-label" data-i18n="lang.choose">Lingua</span>
+              <span class="lang-current" lang="it">Italiano</span>
+              <span class="lang-caret" aria-hidden="true"></span>
+            </button>
+            <ul id="lang-list" class="lang-list" role="menu" aria-labelledby="lang-label" hidden>
+              <li role="none"><button type="button" role="menuitemradio" data-set-lang="it" lang="it" aria-checked="true">Italiano</button></li>
+              <li role="none"><button type="button" role="menuitemradio" data-set-lang="en" lang="en" aria-checked="false">English</button></li>
+              <li role="none"><button type="button" role="menuitemradio" data-set-lang="fr" lang="fr" aria-checked="false">Français</button></li>
+              <li role="none"><button type="button" role="menuitemradio" data-set-lang="es" lang="es" aria-checked="false">Español</button></li>
+              <li role="none"><button type="button" role="menuitemradio" data-set-lang="de" lang="de" aria-checked="false">Deutsch</button></li>
+              <li role="none"><button type="button" role="menuitemradio" data-set-lang="pt" lang="pt" aria-checked="false">Português</button></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </header>
 
     <main id="contenuto" class="wrap">
       <section class="hero" aria-labelledby="titolo-principale">
         <div class="hero-copy">
-          <p class="badge">App in collaudo</p>
-          <h1 id="titolo-principale">Un solo posto per tutto ciò che collezioni.</h1>
-          <p class="lead">
+          <p class="badge" data-i18n="hero.badge">App in collaudo</p>
+          <h1 id="titolo-principale" data-i18n="hero.title">Un solo posto per tutto ciò che collezioni.</h1>
+          <p class="lead" data-i18n="hero.lead">
             My Collections, negli store indicata come My Collections: Oggetti,
             serve a catalogare collezioni, oggetti ed esemplari. I dati della
             collezione restano sul dispositivo. L’app è ancora in collaudo:
             questa pagina non offre download pubblici né versioni di prova.
           </p>
           <div class="actions">
-            <a class="button button-primary" href="privacy.html">Leggi l’informativa privacy</a>
-            <a class="button button-secondary" href="mailto:hopeandtrust.dev@gmail.com">Scrivi a hopeandtrust.dev@gmail.com</a>
+            <a class="button button-primary" href="privacy.html" data-i18n="hero.privacy">Leggi l’informativa privacy</a>
+            <a class="button button-secondary" href="#contatti" data-i18n="hero.contact">Vai ai contatti</a>
           </div>
         </div>
-        <img class="hero-icon" src="icon.png" width="256" height="256" alt="Icona di My Collections: teca con orologio, francobollo, moneta e stella">
+        <img class="hero-icon" src="icon.png" width="256" height="256" alt="Icona di My Collections: teca con orologio, francobollo, moneta e stella" data-i18n-alt="hero.iconAlt">
       </section>
 
       <section class="section" aria-labelledby="funzioni">
-        <h2 id="funzioni">Cosa puoi fare nell’app</h2>
-        <p class="muted">Le funzioni elencate sono quelle già presenti nella versione in collaudo.</p>
+        <h2 id="funzioni" data-i18n="features.title">Cosa puoi fare nell’app</h2>
+        <p class="muted" data-i18n="features.lead">Le funzioni elencate sono quelle già presenti nella versione in collaudo.</p>
         <div class="grid grid-2">
           <article class="card">
-            <h3>Collezioni, oggetti ed esemplari</h3>
-            <p>Crei collezioni per monete, francobolli, orologi, schede telefoniche, figurine, vini o una categoria personalizzata. Per ogni oggetto puoi registrare più esemplari, con stato, condizione, collocazione e note.</p>
+            <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+              <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+              <rect x="12" y="16" width="12" height="22" rx="2" fill="none" stroke="#40372f" stroke-width="2"></rect>
+              <rect x="28" y="12" width="12" height="26" rx="2" fill="none" stroke="#40372f" stroke-width="2"></rect>
+              <path d="M15 22h6M15 27h6M31 19h6M31 24h6" stroke="#c4a36a" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            <h3 data-i18n="features.collections.title">Collezioni, oggetti ed esemplari</h3>
+            <p data-i18n="features.collections.text">Crei collezioni per monete, francobolli, orologi, schede telefoniche, figurine, vini o una categoria personalizzata. Per ogni oggetto puoi registrare più esemplari, con stato, condizione, collocazione e note.</p>
           </article>
           <article class="card">
-            <h3>Foto, allegati e titolo da foto</h3>
-            <p>Aggiungi fotografie da fotocamera o galleria e allegati documentali. Puoi anche leggere il titolo di un oggetto da una foto: il riconoscimento del testo avviene sul dispositivo.</p>
+            <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+              <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+              <rect x="11" y="18" width="30" height="20" rx="4" fill="none" stroke="#40372f" stroke-width="2"></rect>
+              <circle cx="26" cy="28" r="6" fill="none" stroke="#c4a36a" stroke-width="2"></circle>
+              <path d="M20 18l2.2-4h7.6L32 18" fill="none" stroke="#40372f" stroke-width="2" stroke-linejoin="round"></path>
+            </svg>
+            <h3 data-i18n="features.photos.title">Foto, allegati e titolo da foto</h3>
+            <p data-i18n="features.photos.text">Aggiungi fotografie da fotocamera o galleria e allegati documentali. Puoi anche leggere il titolo di un oggetto da una foto: il riconoscimento del testo avviene sul dispositivo.</p>
           </article>
           <article class="card">
-            <h3>Valori, spese e statistiche</h3>
-            <p>Registri prezzi, stime, vendite e spese extra. Le statistiche mostrano capitale investito, valore stimato e vendite. Se serve un cambio, l’app chiede solo valuta e data, senza inviare gli importi.</p>
+            <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+              <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+              <circle cx="20" cy="28" r="8" fill="none" stroke="#40372f" stroke-width="2"></circle>
+              <circle cx="32" cy="24" r="8" fill="none" stroke="#c4a36a" stroke-width="2"></circle>
+              <path d="M32 20.5v7M29.5 24h5" stroke="#40372f" stroke-width="1.8" stroke-linecap="round"></path>
+            </svg>
+            <h3 data-i18n="features.values.title">Valori, spese e statistiche</h3>
+            <p data-i18n="features.values.text">Registri prezzi, stime, vendite e spese extra. Le statistiche mostrano capitale investito, valore stimato e vendite. Se serve un cambio, l’app chiede solo valuta e data, senza inviare gli importi.</p>
           </article>
           <article class="card">
-            <h3>Wishlist, ricerca e collocazioni</h3>
-            <p>Tieni una lista dei desideri, cerchi nell’archivio e organizzi i luoghi in cui conservi gli esemplari, anche in modo annidato.</p>
+            <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+              <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+              <circle cx="23" cy="23" r="8" fill="none" stroke="#40372f" stroke-width="2"></circle>
+              <path d="M29 29l8 8" stroke="#40372f" stroke-width="2.2" stroke-linecap="round"></path>
+              <path d="M23 19.5v7M19.5 23h7" stroke="#c4a36a" stroke-width="2" stroke-linecap="round"></path>
+            </svg>
+            <h3 data-i18n="features.wishlist.title">Wishlist, ricerca e collocazioni</h3>
+            <p data-i18n="features.wishlist.text">Tieni una lista dei desideri, cerchi nell’archivio e organizzi i luoghi in cui conservi gli esemplari, anche in modo annidato.</p>
           </article>
           <article class="card">
-            <h3>Campi, etichette e cataloghi</h3>
-            <p>Aggiungi campi personalizzati ed etichette. Per alcune categorie puoi aprire, se lo scegli, una ricerca su cataloghi esterni come Numista, Colnect, uCoin, StampWorld, Chrono24 o Wine-Searcher.</p>
+            <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+              <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+              <path d="M14 22.5V16h8.5L38 31.5 31.5 38 16 22.5" fill="none" stroke="#40372f" stroke-width="2" stroke-linejoin="round"></path>
+              <circle cx="20" cy="20" r="1.8" fill="#c4a36a"></circle>
+            </svg>
+            <h3 data-i18n="features.fields.title">Campi, etichette e cataloghi</h3>
+            <p data-i18n="features.fields.text">Aggiungi campi personalizzati ed etichette. Per alcune categorie puoi aprire, se lo scegli, una ricerca su cataloghi esterni come Numista, Colnect, uCoin, StampWorld, Chrono24 o Wine-Searcher.</p>
           </article>
           <article class="card">
-            <h3>Importazione, esportazione e backup</h3>
-            <p>Importi Excel o CSV in una collezione nuova. Esporti catalogo PDF, Excel o CSV. Crei un backup ZIP e lo salvi dove preferisci, anche in una cartella collegata a un servizio cloud.</p>
+            <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+              <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+              <path d="M18 20h16M18 26h16M18 32h10" stroke="#40372f" stroke-width="2" stroke-linecap="round"></path>
+              <path d="M34 30l5 5-5 5" fill="none" stroke="#c4a36a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <h3 data-i18n="features.backup.title">Importazione, esportazione e backup</h3>
+            <p data-i18n="features.backup.text">Importi Excel o CSV in una collezione nuova. Esporti catalogo PDF, Excel o CSV. Crei un backup ZIP e lo salvi dove preferisci, anche in una cartella collegata a un servizio cloud.</p>
           </article>
         </div>
       </section>
 
-      <section class="section grid grid-3" aria-label="Altre caratteristiche">
+      <section class="section grid grid-3" data-i18n-aria="extra.aria" aria-label="Altre caratteristiche">
         <article class="card">
-          <h3>Lingue e temi</h3>
-          <p>L’interfaccia è disponibile in italiano, inglese, francese, spagnolo, tedesco e portoghese. Puoi scegliere il tema chiaro Pearl &amp; Slate o il tema scuro Sage &amp; Gold.</p>
+          <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+            <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+            <circle cx="26" cy="26" r="12" fill="none" stroke="#40372f" stroke-width="2"></circle>
+            <path d="M14 26h24M26 14c3.5 3.4 5.4 7.4 5.4 12S29.5 34.6 26 38c-3.5-3.4-5.4-7.4-5.4-12S22.5 17.4 26 14z" fill="none" stroke="#c4a36a" stroke-width="2"></path>
+          </svg>
+          <h3 data-i18n="extra.languages.title">Lingue e temi</h3>
+          <p data-i18n="extra.languages.text">L’interfaccia è disponibile in italiano, inglese, francese, spagnolo, tedesco e portoghese. Puoi scegliere il tema chiaro Pearl &amp; Slate o il tema scuro Sage &amp; Gold.</p>
         </article>
         <article class="card">
-          <h3>Modalità privacy</h3>
-          <p>Toccando l’occhio in alto puoi nascondere importi, riepiloghi economici e allegati mentre mostri l’app ad altre persone. Titoli, note e fotografie restano visibili.</p>
+          <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+            <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+            <path d="M12 26s6-10 14-10 14 10 14 10-6 10-14 10-14-10-14-10z" fill="none" stroke="#40372f" stroke-width="2"></path>
+            <circle cx="26" cy="26" r="4" fill="none" stroke="#c4a36a" stroke-width="2"></circle>
+          </svg>
+          <h3 data-i18n="extra.privacy.title">Modalità privacy</h3>
+          <p data-i18n="extra.privacy.text">Toccando l’occhio in alto puoi nascondere importi, riepiloghi economici e allegati mentre mostri l’app ad altre persone. Titoli, note e fotografie restano visibili.</p>
         </article>
         <article class="card">
-          <h3>Dati sul dispositivo</h3>
-          <p>Collezioni, foto, allegati e preferenze restano sul telefono o sul tablet. Alcune funzioni usano la rete: cambi valuta, cataloghi aperti da te, metriche tecniche di ML Kit e, solo nelle versioni di collaudo configurate, RevenueCat.</p>
+          <svg class="card-icon" width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+            <rect width="52" height="52" rx="14" fill="#efe4cf"></rect>
+            <rect x="18" y="11" width="16" height="30" rx="3" fill="none" stroke="#40372f" stroke-width="2"></rect>
+            <path d="M23 36h6" stroke="#c4a36a" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+          <h3 data-i18n="extra.device.title">Dati sul dispositivo</h3>
+          <p data-i18n="extra.device.text">Collezioni, foto, allegati e preferenze restano sul telefono o sul tablet. Alcune funzioni usano la rete: cambi valuta, cataloghi aperti da te, metriche tecniche di ML Kit e, nelle versioni distribuite configurate, RevenueCat per acquisto, verifica Pro e ripristino.</p>
         </article>
       </section>
 
       <section class="section notice" aria-labelledby="collaudo">
-        <h2 id="collaudo">Stato del collaudo</h2>
+        <h2 id="collaudo" data-i18n="trial.title">Stato del collaudo</h2>
         <p>
-          My Collections è in collaudo. Non è ancora presentata come app
-          pubblica sugli store e questa pagina non contiene collegamenti di
-          download. Per assistenza, privacy o suggerimenti scrivi a
+          <span data-i18n="trial.text">My Collections è in collaudo. Non è ancora presentata come app pubblica sugli store e questa pagina non contiene collegamenti di download. Per assistenza, privacy o suggerimenti usa la sezione contatti:</span>
           <a href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a>.
         </p>
       </section>
 
-      <section class="section panel contact-box" aria-labelledby="privacy-contatto">
-        <h2 id="privacy-contatto">Privacy e contatto</h2>
-        <p>
+      <section class="section panel contact-box" id="contatti" aria-labelledby="privacy-contatto">
+        <h2 id="privacy-contatto" data-i18n="contact.title">Privacy e contatto</h2>
+        <p data-i18n="contact.owner">
           Titolare: Daniele Camilli, Italia. Marchio: Hope &amp; Trust.
           L’informativa completa spiega quali dati restano sul dispositivo e
           quali trattamenti possono coinvolgere servizi esterni.
         </p>
         <p>
-          <a href="privacy.html">Informativa sulla privacy</a>
-          ·
-          <a href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a>
+          <a href="privacy.html" data-i18n="contact.privacy">Informativa sulla privacy</a>
         </p>
+        <p class="contact-email">
+          <span data-i18n="contact.emailLabel">Email:</span>
+          <a id="email-address" href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a>
+        </p>
+        <p>
+          <button type="button" class="button button-secondary" id="copy-email" data-i18n="contact.copy">Copia email</button>
+        </p>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+        <p class="muted" data-i18n="contact.hint">Puoi selezionare l’indirizzo anche senza programma di posta. Il collegamento email apre il programma configurato sul dispositivo.</p>
+      </section>
+
+      <section class="section" aria-labelledby="altre-app">
+        <h2 id="altre-app" data-i18n="apps.title">Altre app dello sviluppatore</h2>
+        <a class="app-tile" href="https://rraymon150.github.io/my-bike-garage-website/">
+          <img src="assets/my-bike-garage-logo.png" width="112" height="112" alt="">
+          <span class="app-tile-copy">
+            <span class="app-tile-name">My Bike Garage</span>
+            <span class="app-tile-text" data-i18n="apps.mbg">Organizza garage, tecnica, officina, spese e documenti delle tue biciclette, con esportazione Excel.</span>
+            <span class="app-tile-more" data-i18n="apps.open">Apri il sito di My Bike Garage</span>
+          </span>
+        </a>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <p>© 2026 Daniele Camilli · Hope &amp; Trust</p>
-        <p><a href="privacy.html">Privacy policy</a></p>
+        <p><a href="privacy.html" data-i18n="footer.privacy">Privacy policy</a></p>
       </div>
     </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>

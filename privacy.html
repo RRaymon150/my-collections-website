@@ -23,7 +23,7 @@
         <nav class="nav" aria-label="Principale">
           <a href="index.html">Presentazione</a>
           <a href="privacy.html" aria-current="page">Privacy</a>
-          <a href="mailto:hopeandtrust.dev@gmail.com">Contatto</a>
+          <a href="#contatti">Contatto</a>
         </nav>
       </div>
     </header>
@@ -65,7 +65,7 @@
       <p>Questa informativa descrive:</p>
       <ul>
         <li>i dati che l’app My Collections conserva sul dispositivo;</li>
-        <li>i trattamenti che possono avvenire quando usi funzioni di rete, fotocamera, foto, backup, cataloghi esterni o, solo nelle versioni di collaudo configurate, gli acquisti;</li>
+        <li>i trattamenti che possono avvenire quando usi funzioni di rete, fotocamera, foto, backup, cataloghi esterni o, nelle versioni distribuite configurate, gli acquisti;</li>
         <li>i dati trattati se scrivi all’indirizzo di contatto;</li>
         <li>i dati tecnici trattati quando visiti questo sito, ospitato su GitHub Pages.</li>
       </ul>
@@ -153,8 +153,8 @@
       <p>L’app non disattiva e non configura in modo esplicito il backup automatico di Android né il backup iCloud. Se sul dispositivo sono attivi, il sistema può includere i dati dell’app nelle proprie copie, secondo le impostazioni di Android, Google, Apple e dell’account che usi. Il titolare non gestisce quelle copie.</p>
 
       <h2 id="acquisti">9. Acquisti e RevenueCat</h2>
-      <p>Gli acquisti in-app sono attualmente disponibili solo nelle versioni di collaudo configurate. Nelle versioni Profile e Release il servizio RevenueCat non viene avviato e gli acquisti restano spenti.</p>
-      <p>Quando una versione di collaudo configurata usa RevenueCat, la finalità è verificare l’acquisto, concedere l’accesso alla funzione Pro di collaudo e ripristinare gli acquisti già effettuati. La base giuridica è l’esecuzione del servizio richiesto, articolo 6, paragrafo 1, lettera b, del GDPR.</p>
+      <p>Nelle versioni distribuite configurate, l’app usa RevenueCat per l’acquisto di Pro, per verificare lo stato Pro e per ripristinare gli acquisti già effettuati. L’app resta in collaudo.</p>
+      <p>Quando una versione configurata usa RevenueCat, la finalità è verificare l’acquisto, concedere l’accesso alla funzione Pro e ripristinare gli acquisti già effettuati. La base giuridica è l’esecuzione del servizio richiesto, articolo 6, paragrafo 1, lettera b, del GDPR.</p>
       <p>L’app non crea un account e non chiede una registrazione. RevenueCat genera un identificatore tecnico pseudonimo, con prefisso <code>$RCAnonymousID:</code>, e lo conserva sul dispositivo. Non è un nome, un’email né un account dell’app. Se disinstalli e reinstalli l’app, può esserne generato uno nuovo.</p>
       <p>Secondo la documentazione di RevenueCat, in questo caso possono essere trattati:</p>
       <ul>
@@ -166,7 +166,7 @@
       <p>L’accordo sul trattamento dei dati di RevenueCat indica anche categorie che possono essere trattate secondo la configurazione, tra cui identificativi, indirizzo IP, paese o regione e lingua. Per questi dati RevenueCat agisce come responsabile del trattamento per conto del titolare. Il titolare non inserisce nome, email o altri attributi dell’utente.</p>
       <p>Apple e Google restano autonomi per i dati di pagamento e per l’account dello store. Il titolare non riceve i dati completi della carta o dell’account di pagamento. L’eliminazione dei dati nell’app non cancella da sola i dati conservati dagli store o, se è stato usato, da RevenueCat.</p>
       <p>Fonti: <a href="https://www.revenuecat.com/docs/customers/identifying-customers">identificativi RevenueCat</a>, <a href="https://www.revenuecat.com/privacy-policy">privacy policy RevenueCat</a>, <a href="https://www.revenuecat.com/gdpr">RevenueCat e GDPR</a>, <a href="https://www.revenuecat.com/dpa">accordo sul trattamento dei dati</a>.</p>
-      <p>Se gli acquisti saranno attivati anche nelle versioni distribuite, questa informativa sarà aggiornata prima di quel cambiamento.</p>
+      <p>Se una versione distribuita non è configurata con RevenueCat, gli acquisti non vengono avviati in quella copia dell’app.</p>
 
       <h2 id="email">10. Email di assistenza e suggerimenti</h2>
       <p>Se scrivi a <a href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a>, il messaggio parte dal programma di posta che scegli tu. L’app non contiene un modulo interno di invio email.</p>
@@ -183,12 +183,12 @@
       <p>I trattamenti hanno queste finalità e basi giuridiche:</p>
       <ul>
         <li><strong>Fornire le funzioni dell’app richieste da te</strong>, come salvare la collezione, usare foto e allegati, leggere un titolo, calcolare equivalenti o esportare un file. Base giuridica: esecuzione di misure precontrattuali o del servizio richiesto, articolo 6, paragrafo 1, lettera b, del GDPR, nella misura in cui il trattamento è necessario a fornirti l’app.</li>
-        <li><strong>Verificare, concedere e ripristinare gli acquisti nelle versioni di collaudo configurate.</strong> Base giuridica: esecuzione del servizio richiesto, articolo 6, paragrafo 1, lettera b, del GDPR. RevenueCat tratta questi dati per conto del titolare.</li>
+        <li><strong>Verificare, concedere e ripristinare gli acquisti nelle versioni distribuite configurate.</strong> Base giuridica: esecuzione del servizio richiesto, articolo 6, paragrafo 1, lettera b, del GDPR. RevenueCat tratta questi dati per conto del titolare.</li>
         <li><strong>Rispondere a email di assistenza, privacy o suggerimenti.</strong> Base giuridica: misure precontrattuali o contrattuali richieste da te, articolo 6, paragrafo 1, lettera b; per i suggerimenti, anche legittimo interesse a migliorare l’app, articolo 6, paragrafo 1, lettera f.</li>
         <li><strong>Gestire richieste sui diritti privacy.</strong> Base giuridica: obbligo legale, articolo 6, paragrafo 1, lettera c.</li>
         <li><strong>Pubblicare questo sito e consentire a GitHub di registrare gli indirizzi IP per sicurezza.</strong> Base giuridica: legittimo interesse a rendere disponibili le informazioni sull’app e a mantenere sicuro il servizio di hosting, articolo 6, paragrafo 1, lettera f.</li>
         <li><strong>Metriche tecniche di ML Kit.</strong> Il titolare usa ML Kit per leggere il titolo da una foto, funzione richiesta da te, sulla base dell’articolo 6, paragrafo 1, lettera b. Google tratta le metriche tecniche e d’uso come soggetto autonomo, per diagnostica, manutenzione e miglioramento delle proprie API, come descritto nei termini ML Kit.</li>
-        <li><strong>Store Apple e Google.</strong> Quando un acquisto di collaudo passa dallo store, Apple o Google trattano i dati di pagamento e dell’account store in modo autonomo. Il titolare non determina quelle operazioni di pagamento.</li>
+        <li><strong>Store Apple e Google.</strong> Quando un acquisto passa dallo store, Apple o Google trattano i dati di pagamento e dell’account store in modo autonomo. Il titolare non determina quelle operazioni di pagamento.</li>
       </ul>
       <p>Non viene usato il consenso come base generale per il funzionamento dell’app. I permessi di sistema per fotocamera e foto restano comunque necessari sul dispositivo per quelle funzioni.</p>
       <p>L’app non effettua processi decisionali automatizzati né profilazione.</p>
@@ -199,20 +199,20 @@
       <ul>
         <li>il titolare, solo per le email che invii;</li>
         <li>Google, per Gmail, per ML Kit e, se usi Android o servizi Google, per eventuali backup di sistema;</li>
-        <li>Apple, per eventuali backup iCloud e per gli acquisti App Store se in futuro o in collaudo vengono usati;</li>
+        <li>Apple, per eventuali backup iCloud e per gli acquisti App Store nelle versioni configurate;</li>
         <li>Frankfurter e Cloudflare, per le richieste di cambio e i dati tecnici di connessione;</li>
         <li>i gestori dei cataloghi esterni, solo se apri volontariamente quelle pagine;</li>
         <li>il servizio cloud o il provider che scegli per salvare backup o esportazioni;</li>
         <li>GitHub, per l’hosting di questo sito e i log di sicurezza;</li>
-        <li>RevenueCat, solo se usi una versione di collaudo in cui il servizio è configurato;</li>
+        <li>RevenueCat, se usi una versione distribuita in cui il servizio è configurato;</li>
         <li>l’app o il servizio con cui apri un allegato.</li>
       </ul>
       <p>Alcuni di questi soggetti possono trattare dati fuori dallo Spazio economico europeo, in particolare negli Stati Uniti. Le garanzie documentate dai servizi effettivamente usati sono le seguenti.</p>
       <ul>
         <li><strong>Google</strong>, per Gmail, ML Kit e gli eventuali backup Android collegati all’account Google. Google dichiara di basarsi su decisioni di adeguatezza, sul Data Privacy Framework UE-USA, sull’estensione del Regno Unito e sul framework Svizzera-USA, e sulle clausole contrattuali tipo quando manca una decisione di adeguatezza. Puoi consultare le <a href="https://policies.google.com/privacy/frameworks?hl=it">normative Google sul trasferimento dei dati</a> e la certificazione di Google LLC sul sito <a href="https://www.dataprivacyframework.gov/participant/5780">Data Privacy Framework</a>.</li>
-        <li><strong>Apple</strong>, per gli eventuali backup iCloud e per gli acquisti App Store nelle versioni di collaudo. Apple dichiara che i trasferimenti di dati personali raccolti nello Spazio economico europeo, nel Regno Unito e in Svizzera sono regolati da clausole contrattuali tipo, e che una copia può essere chiesta da <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>. I dettagli sono nella <a href="https://www.apple.com/legal/privacy/">privacy policy Apple</a>.</li>
+        <li><strong>Apple</strong>, per gli eventuali backup iCloud e per gli acquisti App Store nelle versioni configurate. Apple dichiara che i trasferimenti di dati personali raccolti nello Spazio economico europeo, nel Regno Unito e in Svizzera sono regolati da clausole contrattuali tipo, e che una copia può essere chiesta da <a href="https://www.apple.com/legal/privacy/contact/">apple.com/legal/privacy/contact</a>. I dettagli sono nella <a href="https://www.apple.com/legal/privacy/">privacy policy Apple</a>.</li>
         <li><strong>GitHub</strong>, per l’hosting di questo sito e i log degli indirizzi IP. GitHub dichiara di usare le clausole contrattuali tipo della decisione 2021/914 e di essere certificata per il Data Privacy Framework UE-USA, l’estensione del Regno Unito e il framework Svizzera-USA. Puoi consultare la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>, il <a href="https://github.com/customer-terms/github-data-protection-agreement">Data Protection Agreement</a> e la certificazione su <a href="https://www.dataprivacyframework.gov/participant/6174">Data Privacy Framework</a>.</li>
-        <li><strong>RevenueCat</strong>, solo nelle versioni di collaudo configurate. RevenueCat ha sede negli Stati Uniti. L’accordo sul trattamento dei dati mette a disposizione le clausole contrattuali tipo UE 2021/914, modulo 2 quando il cliente è titolare, e prevede anche l’addendum britannico e gli adattamenti per la Svizzera. Puoi consultare il <a href="https://www.revenuecat.com/dpa">Data Processing Addendum</a>.</li>
+        <li><strong>RevenueCat</strong>, nelle versioni distribuite configurate. RevenueCat ha sede negli Stati Uniti. L’accordo sul trattamento dei dati mette a disposizione le clausole contrattuali tipo UE 2021/914, modulo 2 quando il cliente è titolare, e prevede anche l’addendum britannico e gli adattamenti per la Svizzera. Puoi consultare il <a href="https://www.revenuecat.com/dpa">Data Processing Addendum</a>.</li>
         <li><strong>Frankfurter e Cloudflare.</strong> Frankfurter dichiara che il server dell’API è nell’Unione europea. Cloudflare, posto davanti al servizio, può trattare indirizzi IP anche fuori dall’Unione europea. Cloudflare dichiara di basarsi sul Data Privacy Framework UE-USA, sull’estensione del Regno Unito e sul framework Svizzera-USA per i trasferimenti verso gli Stati Uniti, e sulle clausole contrattuali tipo per gli altri trasferimenti. Puoi consultare la <a href="https://www.cloudflare.com/privacypolicy/">privacy policy Cloudflare</a>, le <a href="https://www.cloudflare.com/trust-hub/gdpr/">FAQ GDPR Cloudflare</a> e la certificazione su <a href="https://www.dataprivacyframework.gov/participant/5666">Data Privacy Framework</a>.</li>
         <li><strong>Cataloghi esterni e servizi cloud scelti da te.</strong> Se apri un catalogo o salvi un backup presso un provider cloud, quel gestore agisce in modo autonomo. Le garanzie per eventuali trasferimenti sono quelle pubblicate nella sua informativa.</li>
       </ul>
@@ -249,14 +249,27 @@
         <li>opposizione ai trattamenti basati sul legittimo interesse;</li>
         <li>revoca del consenso, se in futuro un trattamento si baserà sul consenso, senza pregiudicare la liceità precedente.</li>
       </ul>
-      <p>Poiché i contenuti della collezione restano sul tuo dispositivo, molti di questi dati li puoi consultare, correggere, esportare o cancellare direttamente nell’app. Per i dati delle email, per gli eventuali dati trattati da RevenueCat per conto del titolare nelle versioni di collaudo configurate, o per altre richieste, scrivi a <a href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a>.</p>
-      <p>Per individuare i dati RevenueCat potranno servire informazioni strettamente necessarie, come l’identificatore tecnico pseudonimo, la piattaforma usata e la data approssimativa dell’acquisto di collaudo. Non ti verranno chieste password, credenziali dell’account store né i dati completi di pagamento.</p>
+      <p>Poiché i contenuti della collezione restano sul tuo dispositivo, molti di questi dati li puoi consultare, correggere, esportare o cancellare direttamente nell’app. Per i dati delle email, per gli eventuali dati trattati da RevenueCat per conto del titolare nelle versioni distribuite configurate, o per altre richieste, scrivi a <a href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a>.</p>
+      <p>Per individuare i dati RevenueCat potranno servire informazioni strettamente necessarie, come l’identificatore tecnico pseudonimo, la piattaforma usata e la data approssimativa dell’acquisto. Non ti verranno chieste password, credenziali dell’account store né i dati completi di pagamento.</p>
       <p>Per i dati trattati in modo autonomo da Google, Apple, GitHub, Cloudflare o dai cataloghi esterni puoi rivolgerti anche direttamente a quei fornitori, secondo le loro informative. Resta fermo il diritto di scrivere al titolare.</p>
       <p>Hai anche il diritto di proporre reclamo al Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Roma, sito <a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>. Il reclamo è gratuito. Le modalità aggiornate sono pubblicate dal Garante.</p>
 
       <h2 id="aggiornamenti">17. Aggiornamenti</h2>
       <p>Questa informativa può essere aggiornata se cambiano l’app, i servizi usati o i dati di contatto. La data in alto indica la versione corrente. Se un cambiamento è rilevante, sarà reso riconoscibile su questa pagina.</p>
       <p><a href="index.html">Torna alla presentazione</a></p>
+
+      <section class="section panel contact-box" id="contatti" aria-labelledby="contatti-titolo">
+        <h2 id="contatti-titolo">Contatti</h2>
+        <p>Per privacy, assistenza e suggerimenti puoi scrivere a questo indirizzo. Puoi selezionarlo anche senza programma di posta.</p>
+        <p class="contact-email">
+          <span>Email:</span>
+          <a id="email-address" href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a>
+        </p>
+        <p>
+          <button type="button" class="button button-secondary" id="copy-email">Copia email</button>
+        </p>
+        <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+      </section>
     </main>
 
     <footer class="site-footer">
@@ -265,5 +278,6 @@
         <p><a href="mailto:hopeandtrust.dev@gmail.com">hopeandtrust.dev@gmail.com</a></p>
       </div>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>

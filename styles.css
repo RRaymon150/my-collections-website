@@ -53,9 +53,22 @@ a:hover {
 
 a:focus-visible,
 button:focus-visible,
-.skip-link:focus {
+.skip-link:focus,
+.app-tile:focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .skip-link {
@@ -134,6 +147,15 @@ button:focus-visible,
   font-size: 0.92rem;
 }
 
+.header-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem 1rem;
+  min-width: 0;
+}
+
 .nav {
   display: flex;
   flex-wrap: wrap;
@@ -142,6 +164,86 @@ button:focus-visible,
 
 .nav a {
   font-weight: 600;
+}
+
+.lang-switch {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--gold);
+  border-radius: 0.75rem;
+  background: var(--gold);
+  color: var(--on-gold);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.lang-caret {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-0.12rem) rotate(45deg);
+}
+
+.lang-toggle[aria-expanded="true"] .lang-caret {
+  transform: translateY(0.12rem) rotate(225deg);
+}
+
+.lang-list {
+  position: absolute;
+  top: calc(100% + 0.4rem);
+  right: 0;
+  z-index: 30;
+  width: max-content;
+  min-width: 11rem;
+  max-width: calc(100vw - 1.5rem);
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+}
+
+.lang-list[hidden] {
+  display: none;
+}
+
+.lang-list button {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.75rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.lang-list button[aria-checked="true"] {
+  background: #efe4cf;
+  color: var(--on-gold);
+}
+
+.lang-list button:hover {
+  background: #f3eadb;
 }
 
 .hero,
@@ -201,10 +303,15 @@ button:focus-visible,
 
 .button {
   display: inline-block;
+  max-width: 100%;
   padding: 0.7rem 1rem;
   border-radius: 0.75rem;
   text-decoration: none;
+  font: inherit;
   font-weight: 700;
+  text-align: center;
+  white-space: normal;
+  cursor: pointer;
 }
 
 .button-primary {
@@ -243,6 +350,13 @@ button:focus-visible,
   padding: 1.15rem 1.2rem;
 }
 
+.card-icon {
+  display: block;
+  width: 3.25rem;
+  height: 3.25rem;
+  margin-bottom: 0.75rem;
+}
+
 .card h3 {
   margin: 0 0 0.45rem;
   font-size: 1.12rem;
@@ -261,6 +375,64 @@ button:focus-visible,
 .contact-box {
   display: grid;
   gap: 0.6rem;
+}
+
+.contact-email {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.5rem;
+  align-items: baseline;
+}
+
+.contact-email a {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.copy-status {
+  min-height: 1.4em;
+  color: var(--muted);
+}
+
+.app-tile {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  padding: 1.15rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.app-tile img {
+  width: 7rem;
+  height: 7rem;
+  object-fit: contain;
+  border-radius: 1.2rem;
+}
+
+.app-tile-copy {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.app-tile-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.app-tile-text,
+.app-tile-more {
+  color: var(--muted);
+}
+
+.app-tile-more {
+  font-weight: 700;
+  color: var(--text);
 }
 
 .privacy {
@@ -311,11 +483,22 @@ button:focus-visible,
 
 @media (max-width: 759px) {
   .header-inner,
-  .footer-inner {
+  .footer-inner,
+  .header-end {
     align-items: flex-start;
+  }
+
+  .header-end {
+    width: 100%;
+    justify-content: space-between;
   }
 
   .hero-icon {
     order: -1;
+  }
+
+  .app-tile {
+    grid-template-columns: 1fr;
+    justify-items: start;
   }
 }
